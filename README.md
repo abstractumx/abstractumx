@@ -6,6 +6,6 @@
 - Building...
 
 - Currently developing:
-- Mastertpolo:
-- Tradingplatform
-- iPhoneeCase
+  - Mastertpolo:
+  - Tradingplatform
+  - iPhoneeCase
