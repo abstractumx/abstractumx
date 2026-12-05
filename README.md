@@ -6,8 +6,8 @@
 - Building...
 
 - Currently developing:
-  - Masterpolo
-  - Tradingplatform
-  - iPhone Case
   - NeoPas: https://github.com/abstractumx/neopas
   - ImpetusDAO
+  - Masterpolo
+  - Trading platform
+  - iPhone Case
