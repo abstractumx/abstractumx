@@ -10,3 +10,4 @@
   - Tradingplatform
   - iPhone Case
   - NeoPas: https://github.com/abstractumx/neopas
+  - ImpetusDAO
