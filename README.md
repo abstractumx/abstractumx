@@ -5,11 +5,11 @@
 - ☁️ G-Fan and Apple Juicer
 - Building...
   
-##SOFTWARE
+- SOFTWARE
   - NeoPas: https://github.com/abstractumx/neopas
   - Pflay: https://github.com/abstractumx/pflay
   - Trading platform
   - ImpetusDAO
 
-##HARDWARE
+- HARDWARE
   - iPhone Case
