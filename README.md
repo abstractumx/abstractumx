@@ -2,12 +2,14 @@
 ---
 
 - 🌱 I’m currently learning Python and Linux
-- ☁️ G-Fan
+- ☁️ G-Fan and Apple Juicer
 - Building...
-
-- Currently developing:
+  
+##SOFTWARE
   - NeoPas: https://github.com/abstractumx/neopas
-  - ImpetusDAO
-  - Pflay
+  - Pflay: https://github.com/abstractumx/pflay
   - Trading platform
+  - ImpetusDAO
+
+##HARDWARE
   - iPhone Case
