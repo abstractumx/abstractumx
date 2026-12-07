@@ -8,6 +8,6 @@
 - Currently developing:
   - NeoPas: https://github.com/abstractumx/neopas
   - ImpetusDAO
-  - Masterpolo
+  - Pflay
   - Trading platform
   - iPhone Case
