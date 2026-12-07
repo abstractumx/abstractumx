@@ -12,4 +12,4 @@
   - ImpetusDAO
 
 - HARDWARE
-  - iPhone Case
+  - iPhone Case: https://github.com/abstractumx/iphone-pro-max18-case
