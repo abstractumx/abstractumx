@@ -8,8 +8,8 @@
 - SOFTWARE
   - NeoPas: https://github.com/abstractumx/neopas
   - Pflay: https://github.com/abstractumx/pflay
-  - Trading platform
-  - ImpetusDAO
+  - Trading platform (private)
+  - ImpetusDAO (feasebility study)
 
 - HARDWARE
   - iPhone Case: https://github.com/abstractumx/iphone-pro-max18-case
