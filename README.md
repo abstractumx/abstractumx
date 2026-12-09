@@ -8,6 +8,7 @@
 - SOFTWARE
   - NeoPas: https://github.com/abstractumx/neopas
   - Pflay: https://github.com/abstractumx/pflay
+  - Bytwall
   - Trading platform (private)
   - ImpetusDAO (feasebility study)
 
