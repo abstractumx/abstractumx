@@ -6,7 +6,7 @@
 - Building...
   
 - SOFTWARE
-  - NeoPas: https://github.com/abstractumx/neopas
+  - NeonPas: https://github.com/abstractumx/neonpas
   - Pflay: https://github.com/abstractumx/pflay
   - Bytwall: https://github.com/abstractumx/bytwall
   - Trading platform (private)
