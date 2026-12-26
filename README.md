@@ -15,3 +15,5 @@
 
 - HARDWARE
   - iPhone Case: https://github.com/abstractumx/iphone-pro-max18-case
+  - e-Bike
+  - Luxury watch
